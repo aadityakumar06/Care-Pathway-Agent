@@ -1,0 +1,43 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases and local data
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# Google ADK
+.adk/
+
+# Deployment secrets
+cloudrun.env.yaml
+
+# Private medical/sample images
+sample_data/xrays/*.png
+sample_data/xrays/*.jpg
+sample_data/xrays/*.jpeg
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
