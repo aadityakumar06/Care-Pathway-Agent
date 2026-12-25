@@ -192,3 +192,6 @@ Dockerfile          container for Cloud Run (see DEPLOY.md)
 - Doctor login and per-doctor queues; patient email verification
 - A verified sending domain for email; secrets in a secret manager
 - A larger X-ray evaluation (more images, a second dataset such as Shenzhen/Montgomery)
+
+## Demo Video
+ https://youtu.be/tnc3N8xQKgQ
